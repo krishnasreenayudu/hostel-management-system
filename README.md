@@ -51,44 +51,6 @@ Student Login:
 Roll Number: S001
 Password: student123
 
-
-Project Structure
-hostelms/
-├── backend/
-│   ├── routes/
-│   │   ├── auth.js         → Login, Register
-│   │   ├── dashboard.js    → Stats
-│   │   ├── students.js     → Student CRUD
-│   │   ├── rooms.js        → Room CRUD + Booking
-│   │   ├── staff.js        → Staff CRUD
-│   │   ├── payments.js     → Payment management
-│   │   └── complaints.js   → Complaint management
-│   ├── middleware/
-│   │   └── auth.js         → JWT middleware
-│   ├── db.js               → MySQL connection
-│   ├── server.js           → Express server
-│   ├── .env                → Config
-│   └── package.json
-├── frontend/
-│   ├── css/style.css       → All styles
-│   ├── js/app.js           → Shared JS utilities
-│   ├── index.html          → Login page
-│   ├── register.html       → Student registration
-│   ├── admin/
-│   │   ├── dashboard.html
-│   │   ├── staff.html
-│   │   ├── rooms.html
-│   │   ├── students.html
-│   │   ├── payments.html
-│   │   └── complaints.html
-│   └── student/
-│       ├── dashboard.html
-│       ├── rooms.html      → Book Room
-│       ├── payments.html
-│       ├── complaints.html
-│       └── profile.html
-└── database.sql            → MySQL schema + seed data
-
 Features
 Admin Portal:
 
